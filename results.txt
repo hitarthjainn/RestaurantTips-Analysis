@@ -1,0 +1,70 @@
+Rows and columns: (244, 7)
+   total_bill   tip  gender smoker  day    time  size
+0       16.99  1.01  Female     No  Sun  Dinner     2
+1       10.34  1.66    Male     No  Sun  Dinner     3
+2       21.01  3.50    Male     No  Sun  Dinner     3
+3       23.68  3.31    Male     No  Sun  Dinner     2
+4       24.59  3.61  Female     No  Sun  Dinner     4
+
+Missing values:
+total_bill    0
+tip           0
+gender        0
+smoker        0
+day           0
+time          0
+size          0
+dtype: int64
+Duplicate rows: 1
+
+Tip percent summary:
+count    244.0
+mean      16.1
+std        6.1
+min        3.6
+25%       12.9
+50%       15.5
+75%       19.1
+max       71.0
+Name: tip_percent, dtype: float64
+
+Average tip percent by day:
+day
+Thur    16.1
+Fri     17.0
+Sat     15.3
+Sun     16.7
+Name: tip_percent, dtype: float64
+
+Average tip percent by time:
+time
+Dinner    16.0
+Lunch     16.4
+Name: tip_percent, dtype: float64
+
+Average tip percent by smoker:
+smoker
+No     15.9
+Yes    16.3
+Name: tip_percent, dtype: float64
+
+Average tip percent by gender:
+gender
+Female    16.6
+Male      15.8
+Name: tip_percent, dtype: float64
+
+Average tip percent by group size:
+      mean  count
+size             
+1     21.7      4
+2     16.6    156
+3     15.2     38
+4     14.6     37
+5     14.1      5
+6     15.6      4
+
+Correlation between bill and tip percent:
+             total_bill  tip_percent
+total_bill         1.00        -0.34
+tip_percent       -0.34         1.00
