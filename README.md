@@ -13,8 +13,6 @@ This is a small data analysis project in Python. I looked at 244 restaurant bill
 The dataset has 244 bills with these columns: total_bill, tip, gender, smoker, day, time (lunch or dinner) and size (group size). I got it from the seaborn-data repository on GitHub:
 https://github.com/mwaskom/seaborn-data
 
-I renamed the original `sex` column to `gender`.
-
 ## What the script does
 
 - Loads the data with pandas
